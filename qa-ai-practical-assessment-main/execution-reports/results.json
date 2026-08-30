@@ -1,0 +1,871 @@
+{
+  "config": {
+    "argv": [
+      "C:\\Program Files\\nodejs\\node.exe",
+      "C:\\Users\\Ankita Dabral\\Downloads\\qa-ai-practical-assessment-main\\qa-ai-practical-assessment-main\\node_modules\\@playwright\\test\\cli.js",
+      "test"
+    ],
+    "configFile": "C:\\Users\\Ankita Dabral\\Downloads\\qa-ai-practical-assessment-main\\qa-ai-practical-assessment-main\\playwright.config.js",
+    "rootDir": "C:/Users/Ankita Dabral/Downloads/qa-ai-practical-assessment-main/qa-ai-practical-assessment-main/tests",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "C:/Users/Ankita Dabral/Downloads/qa-ai-practical-assessment-main/qa-ai-practical-assessment-main/test-results",
+        "repeatEach": 1,
+        "retries": 1,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "ui-chromium",
+        "name": "ui-chromium",
+        "testDir": "C:/Users/Ankita Dabral/Downloads/qa-ai-practical-assessment-main/qa-ai-practical-assessment-main/tests/UI Test",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 90000
+      },
+      {
+        "outputDir": "C:/Users/Ankita Dabral/Downloads/qa-ai-practical-assessment-main/qa-ai-practical-assessment-main/test-results",
+        "repeatEach": 1,
+        "retries": 1,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "api",
+        "name": "api",
+        "testDir": "C:/Users/Ankita Dabral/Downloads/qa-ai-practical-assessment-main/qa-ai-practical-assessment-main/tests/API Test",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 60000
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "list",
+        null
+      ],
+      [
+        "html",
+        {
+          "outputFolder": "execution-reports/html-report",
+          "open": "never"
+        }
+      ],
+      [
+        "json",
+        {
+          "outputFile": "execution-reports/results.json"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "missing",
+    "updateSourceMethod": "patch",
+    "version": "1.62.1",
+    "workers": 1,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "UI Test\\01_registerLoginTest.spec.js",
+      "file": "UI Test/01_registerLoginTest.spec.js",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "UI-AC1 User Registration & Login",
+          "file": "UI Test/01_registerLoginTest.spec.js",
+          "line": 5,
+          "column": 6,
+          "specs": [
+            {
+              "title": "TC-UI-01/02: register, log in, verify saved profile info @smoke",
+              "ok": true,
+              "tags": [
+                "smoke"
+              ],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "ui-chromium",
+                  "projectName": "ui-chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 10339,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "[STEP] Navigate /auth/register\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-08-06T17:24:54.093Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "f7e1344be584ed80b18c-d01cf3613b2ffb6907bd",
+              "file": "UI Test/01_registerLoginTest.spec.js",
+              "line": 6,
+              "column": 3
+            },
+            {
+              "title": "TC-UI-03: registering with an already-used email is rejected @regression",
+              "ok": true,
+              "tags": [
+                "regression"
+              ],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "ui-chromium",
+                  "projectName": "ui-chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 11311,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "[STEP] Navigate /auth/register\n"
+                        },
+                        {
+                          "text": "[STEP] Navigate /auth/register\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-08-06T17:25:07.905Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "f7e1344be584ed80b18c-d1e00f7cf476781f7830",
+              "file": "UI Test/01_registerLoginTest.spec.js",
+              "line": 29,
+              "column": 3
+            },
+            {
+              "title": "TC-UI-04: login with incorrect password is rejected @regression",
+              "ok": true,
+              "tags": [
+                "regression"
+              ],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "ui-chromium",
+                  "projectName": "ui-chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 10832,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "[STEP] Navigate /auth/register\n"
+                        },
+                        {
+                          "text": "[STEP] Navigate /auth/login\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-08-06T17:25:19.226Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "f7e1344be584ed80b18c-7d71a17915f8d053170e",
+              "file": "UI Test/01_registerLoginTest.spec.js",
+              "line": 44,
+              "column": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "UI Test\\02_cartCheckoutTest.spec.js",
+      "file": "UI Test/02_cartCheckoutTest.spec.js",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "UI-AC2 End-to-End Purchase Flow",
+          "file": "UI Test/02_cartCheckoutTest.spec.js",
+          "line": 24,
+          "column": 6,
+          "specs": [
+            {
+              "title": "TC-UI-05: add multiple items and update quantity recalculates totals @smoke",
+              "ok": true,
+              "tags": [
+                "smoke"
+              ],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "ui-chromium",
+                  "projectName": "ui-chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 45368,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "[STEP] Navigate /auth/register\n"
+                        },
+                        {
+                          "text": "[STEP] Navigate /\n"
+                        },
+                        {
+                          "text": "[STEP] Navigate /\n"
+                        },
+                        {
+                          "text": "[STEP] Navigate /\n"
+                        },
+                        {
+                          "text": "[STEP] Navigate /\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-08-06T17:25:30.110Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "2f3865579c368307f68a-5935b5bc52b7cbfaaf45",
+              "file": "UI Test/02_cartCheckoutTest.spec.js",
+              "line": 25,
+              "column": 3
+            },
+            {
+              "title": "TC-UI-06: Cash on Delivery checkout with double confirm generates an invoice @smoke",
+              "ok": true,
+              "tags": [
+                "smoke"
+              ],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "ui-chromium",
+                  "projectName": "ui-chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 47642,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "[STEP] Navigate /auth/register\n"
+                        },
+                        {
+                          "text": "[STEP] Navigate /\n"
+                        },
+                        {
+                          "text": "[STEP] Navigate /\n"
+                        },
+                        {
+                          "text": "[STEP] Navigate /\n"
+                        },
+                        {
+                          "text": "[STEP] Navigate /\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-08-06T17:26:15.498Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "2f3865579c368307f68a-4d7b2bdb9a18c3bce37a",
+              "file": "UI Test/02_cartCheckoutTest.spec.js",
+              "line": 37,
+              "column": 3
+            },
+            {
+              "title": "TC-UI-07: a single Confirm click does not yet generate an invoice @regression",
+              "ok": true,
+              "tags": [
+                "regression"
+              ],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "ui-chromium",
+                  "projectName": "ui-chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 44546,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "[STEP] Navigate /auth/register\n"
+                        },
+                        {
+                          "text": "[STEP] Navigate /\n"
+                        },
+                        {
+                          "text": "[STEP] Navigate /\n"
+                        },
+                        {
+                          "text": "[STEP] Navigate /\n"
+                        },
+                        {
+                          "text": "[STEP] Navigate /\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-08-06T17:27:03.155Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "2f3865579c368307f68a-8dd510a07e1dedd6d801",
+              "file": "UI Test/02_cartCheckoutTest.spec.js",
+              "line": 55,
+              "column": 3
+            },
+            {
+              "title": "TC-UI-08: checkout is blocked with an incomplete billing address @regression",
+              "ok": true,
+              "tags": [
+                "regression"
+              ],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "ui-chromium",
+                  "projectName": "ui-chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 53116,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "[STEP] Navigate /auth/register\n"
+                        },
+                        {
+                          "text": "[STEP] Navigate /\n"
+                        },
+                        {
+                          "text": "[STEP] Navigate /\n"
+                        },
+                        {
+                          "text": "[STEP] Navigate /\n"
+                        },
+                        {
+                          "text": "[STEP] Navigate /\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-08-06T17:27:47.727Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "2f3865579c368307f68a-c515948ab079a7800a46",
+              "file": "UI Test/02_cartCheckoutTest.spec.js",
+              "line": 73,
+              "column": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "UI Test\\03_recordedE2EFlowTest.spec.js",
+      "file": "UI Test/03_recordedE2EFlowTest.spec.js",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "UI-AC3 Recorded End-to-End User Flow",
+          "file": "UI Test/03_recordedE2EFlowTest.spec.js",
+          "line": 5,
+          "column": 6,
+          "specs": [
+            {
+              "title": "TC-UI-09: full recorded journey - register, shop, checkout @smoke",
+              "ok": true,
+              "tags": [
+                "smoke"
+              ],
+              "tests": [
+                {
+                  "timeout": 120000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "ui-chromium",
+                  "projectName": "ui-chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 47804,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "[STEP] Navigate /\n"
+                        },
+                        {
+                          "text": "[STEP] Navigate /\n"
+                        },
+                        {
+                          "text": "[STEP] Navigate /\n"
+                        },
+                        {
+                          "text": "[STEP] Navigate /\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-08-06T17:28:40.869Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "10b792870521863b07c8-f9c3836a109c173f3387",
+              "file": "UI Test/03_recordedE2EFlowTest.spec.js",
+              "line": 6,
+              "column": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "API Test\\01_authCartTest.spec.js",
+      "file": "API Test/01_authCartTest.spec.js",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "API-AC1 User Authentication & Cart Creation",
+          "file": "API Test/01_authCartTest.spec.js",
+          "line": 8,
+          "column": 6,
+          "specs": [
+            {
+              "title": "API-AC1-01/02/03: register, login, obtain token, create cart @smoke",
+              "ok": true,
+              "tags": [
+                "smoke"
+              ],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "api",
+                  "projectName": "api",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1817,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "[STEP] POST /users/register\n"
+                        },
+                        {
+                          "text": "[STEP] POST /users/login\n"
+                        },
+                        {
+                          "text": "[STEP] POST /carts\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-08-06T17:29:35.576Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "733202ee342aef7e5e31-90829a7fe8f7534d3792",
+              "file": "API Test/01_authCartTest.spec.js",
+              "line": 9,
+              "column": 3
+            },
+            {
+              "title": "API-AC1-04: registering a duplicate email is rejected @regression",
+              "ok": true,
+              "tags": [
+                "regression"
+              ],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "api",
+                  "projectName": "api",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1293,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "[STEP] POST /users/register\n"
+                        },
+                        {
+                          "text": "[STEP] POST /users/register\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-08-06T17:29:37.421Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "733202ee342aef7e5e31-5b1a9ca37c262b942520",
+              "file": "API Test/01_authCartTest.spec.js",
+              "line": 29,
+              "column": 3
+            },
+            {
+              "title": "API-AC1-05: login with wrong password is rejected @regression",
+              "ok": true,
+              "tags": [
+                "regression"
+              ],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "api",
+                  "projectName": "api",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1246,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "[STEP] POST /users/register\n"
+                        },
+                        {
+                          "text": "[STEP] POST /users/login\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-08-06T17:29:38.722Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "733202ee342aef7e5e31-477cc8845d2b86567f85",
+              "file": "API Test/01_authCartTest.spec.js",
+              "line": 40,
+              "column": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "API Test\\02_invoiceTest.spec.js",
+      "file": "API Test/02_invoiceTest.spec.js",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "API-AC2 Product Selection & Invoice Generation",
+          "file": "API Test/02_invoiceTest.spec.js",
+          "line": 30,
+          "column": 6,
+          "specs": [
+            {
+              "title": "API-AC2-01/02/03: retrieve products, build cart, generate invoice @smoke",
+              "ok": true,
+              "tags": [
+                "smoke"
+              ],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "api",
+                  "projectName": "api",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 4200,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "[STEP] GET /products\n"
+                        },
+                        {
+                          "text": "[STEP] POST /users/register\n"
+                        },
+                        {
+                          "text": "[STEP] POST /users/login\n"
+                        },
+                        {
+                          "text": "[STEP] GET /products\n"
+                        },
+                        {
+                          "text": "[STEP] POST /carts\n"
+                        },
+                        {
+                          "text": "[STEP] POST /carts/01kzc1zbbvzn2mktxd9kyzx9gf\n"
+                        },
+                        {
+                          "text": "[STEP] GET /carts/01kzc1zbbvzn2mktxd9kyzx9gf\n"
+                        },
+                        {
+                          "text": "[STEP] POST /invoices\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-08-06T17:29:39.978Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "07e21e063a7285e8ce14-1ba3711f6cea6625553f",
+              "file": "API Test/02_invoiceTest.spec.js",
+              "line": 31,
+              "column": 3
+            },
+            {
+              "title": "API-AC2-04: invoice generation rejects missing required billing field @regression",
+              "ok": true,
+              "tags": [
+                "regression"
+              ],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "api",
+                  "projectName": "api",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 3244,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "[STEP] POST /users/register\n"
+                        },
+                        {
+                          "text": "[STEP] POST /users/login\n"
+                        },
+                        {
+                          "text": "[STEP] GET /products\n"
+                        },
+                        {
+                          "text": "[STEP] POST /carts\n"
+                        },
+                        {
+                          "text": "[STEP] POST /carts/01kzc1zez9xrgzhasrv7ehcdrd\n"
+                        },
+                        {
+                          "text": "[STEP] POST /invoices\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-08-06T17:29:44.187Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "07e21e063a7285e8ce14-a06962dc61cf2ba14e46",
+              "file": "API Test/02_invoiceTest.spec.js",
+              "line": 53,
+              "column": 3
+            },
+            {
+              "title": "API-AC2-05: invoice generation rejects an invalid cart_id @regression",
+              "ok": true,
+              "tags": [
+                "regression"
+              ],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "api",
+                  "projectName": "api",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 3250,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "[STEP] POST /users/register\n"
+                        },
+                        {
+                          "text": "[STEP] POST /users/login\n"
+                        },
+                        {
+                          "text": "[STEP] GET /products\n"
+                        },
+                        {
+                          "text": "[STEP] POST /carts\n"
+                        },
+                        {
+                          "text": "[STEP] POST /carts/01kzc1zj4jjesmw2vnm3f7sm7b\n"
+                        },
+                        {
+                          "text": "[STEP] POST /invoices\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-08-06T17:29:47.439Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "07e21e063a7285e8ce14-7d27420e110ef1e46102",
+              "file": "API Test/02_invoiceTest.spec.js",
+              "line": 64,
+              "column": 3
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-08-06T17:24:47.010Z",
+    "duration": 303739.337,
+    "expected": 14,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  }
+}

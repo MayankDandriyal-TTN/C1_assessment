@@ -1,0 +1,10 @@
+.idea/
+node_modules/
+test-results/
+playwright-report/
+.env
+*.log
+
+# Keep execution evidence for assessment submission
+!execution-reports/
+!execution-reports/**

@@ -1,0 +1,27 @@
+Test ID,AC,Type,Category,Module,Test Scenario,Steps,Expected Result,Priority,Status
+TC-MAN-01,AC1,Smoke,Functional,Registration,Register new user with valid details,"1. Open /auth/register
+2. Fill first name last name DOB country IN postal 226022 house 76 street city state phone email password
+3. Click Register",User redirected to login page; registration succeeds,P1,Passed
+TC-MAN-02,AC1,Smoke,Functional,Login,Login with registered credentials,"1. Open /auth/login
+2. Enter registered email and password
+3. Click Login",User logged in; account menu shows user name,P1,Passed
+TC-MAN-03,AC1,Regression,Negative,Registration,Register with duplicate email,"1. Register user successfully
+2. Navigate to register again
+3. Submit same email",Error shown: customer with this email already exists,P2,Passed
+TC-MAN-04,AC1,Regression,Negative,Login,Login with wrong password,"1. Register valid user
+2. Login with wrong password",Login rejected; error message displayed,P2,Passed
+TC-MAN-05,AC2,Smoke,Functional,Cart,Add products and update quantity,"1. Login
+2. Add 2 products to cart
+3. Open cart
+4. Change quantity",Cart total recalculates correctly,P1,Passed
+TC-MAN-06,AC2,Smoke,Functional,Checkout,Cash on Delivery checkout with invoice,"1. Login and add product to cart
+2. Proceed through checkout steps 1-2-3
+3. Fill billing address
+4. Select Cash on Delivery
+5. Click Confirm twice",Payment successful; invoice generated,P1,Passed
+TC-MAN-07,AC2,Regression,Negative,Checkout,Single confirm does not generate invoice,"1. Complete checkout to payment step
+2. Click Confirm once only",Invoice not yet generated; app requires second confirm,P2,Passed
+TC-MAN-08,AC2,Regression,Negative,Checkout,Incomplete billing address blocks checkout,"1. Login and add product
+2. Proceed to billing address
+3. Leave house number empty
+4. Attempt proceed",Proceed button disabled; cannot reach payment,P2,Passed

@@ -1,0 +1,16 @@
+---
+description: Playwright Prism POM conventions for Toolshop QA assessment
+alwaysApply: true
+---
+
+# Playwright / Prism conventions
+
+- Follow existing Page Object Model under `UI/pageobjects/` and `API/pageobjects/`.
+- Prefer `[data-test="..."]` selectors; avoid brittle CSS/XPath when a data-test exists.
+- Tag tests with `@smoke` or `@regression` in the test title.
+- Keep suites small (about 5–8 cases per type). Do not expand scope without asking.
+- Use `generateUniqueUser()` / recorded dataset helpers — never hardcode shared emails.
+- Registration country must use ISO codes (e.g. `IN`), not display labels.
+- Invoice UI flow: Confirm must be pressed twice; keep TC covering single vs double confirm.
+- Skip out-of-stock products on the listing; wait for cart badge after add-to-cart.
+- Do not invent secrets or disable TLS. Prefer `waitUntil: 'domcontentloaded'` with retries for live SUT navigation.
